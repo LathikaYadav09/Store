@@ -1,0 +1,30 @@
+/* Navbar container */
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  background: #111;
+  padding: 15px;
+  margin: 0;
+}
+
+/* Links */
+ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+ul li a:hover {
+  color: #00f2fe;
+}
+
+/* Active effect (optional look) */
+ul li a:active {
+  color: #4facfe;
+}
